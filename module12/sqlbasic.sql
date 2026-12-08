@@ -26,3 +26,5 @@ CREATE TABLE students (
 )
 
 select * from students
+
+drop table students;
