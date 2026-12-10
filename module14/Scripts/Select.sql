@@ -66,5 +66,36 @@ age
 from students 
 order by age desc;
 
+--distinct
+select distinct country from students;
+
+--Problem Soultion with AND opeator
+
+--Select all student who live in United States
+select * from students
+where country = 'United States';
+
+-- Select Students with A+ grade in Database Mangement
+select * from students
+where grade = 'A+' and course = 'Database Management' 
+
+--select student with a blood group O+
+
+select * from students
+where blood_group = 'O+';
+
+
+--Problem soultion with or operator
+
+--select students who lives in india or bangladesh
+select first_name, country from students
+where country = 'Bangladesh' or country = 'India'
+
+
+--select students with grade with A+ or "B-" grade in Computer Science or Data Science
+select * from students
+where (grade = 'A+' or grade = 'B+') and (course = 'Data Science' or course = 'Computer Science');
+
+
 
 
