@@ -19,6 +19,6 @@ select * from person;
 INSERT INTO person (username, email, age, isActive)
 VALUES
 ('tushar', 'tushar@gmail.com', 20, false),
-('rakib', 'rakib@gmail.com', 16, true),
+('rakib', 'rakib@gmail.com', 26, true),
 ('sajib', 'sajib@gmail.com', 22, false),
-('sohel', 'sohel@gmail.com', 11, true);
+('sohel', 'sohel@gmail.com', 44, true);
