@@ -96,6 +96,36 @@ where country = 'Bangladesh' or country = 'India'
 select * from students
 where (grade = 'A+' or grade = 'B+') and (course = 'Data Science' or course = 'Computer Science');
 
+--select student from bangladesh or india and stuent age is 20;
+select * from students
+where (country = 'Bangladesh' or country = 'India') and age = 22;
 
+
+--Comparison operator
+
+--select student above 20 years
+select first_name, age from students 
+where age >= 20;
+
+--select all student without India
+
+--not equal to symbol != or we may use <>
+
+select * from students
+where country != 'India' and country != 'Bangladesh';
+
+--select student whose age between 20 to 22;
+select * from students
+where age between 21 and 24;
+
+--select student from bangladesh india or united state using IN operator
+
+select * from students
+where country in ('Bangladesh', 'India', 'United States')
+
+--Another example of in operator
+
+select * from students 
+where course in ('Database Management', 'Data Science', 'Computer Science') and grade in ('A+', 'B+');
 
 
