@@ -40,7 +40,7 @@ alter column email set default 'default@email.com';
 insert into employee(user_name, age)
 values('mr.jamal', 30);
 
--- add table level constant
+-- add table level contraint
 alter table employee
 add constraint unqiue_employee_email unique (email);
 
