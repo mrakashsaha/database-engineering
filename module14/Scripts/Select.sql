@@ -128,4 +128,29 @@ where country in ('Bangladesh', 'India', 'United States')
 select * from students 
 where course in ('Database Management', 'Data Science', 'Computer Science') and grade in ('A+', 'B+');
 
+--for search type of works in postgres
+--select students whoese first name start with 'A'
+select * from students
+where first_name like 'M%';
 
+select * from students
+where first_name like '%a';
+
+select * from students
+where first_name like 'M__';
+
+select * from students
+where first_name like 'M__';
+
+select * from students
+where first_name like '%a_';
+
+
+--ILIKE is case insensative
+select * from students
+where email ilike 'A%'
+
+
+--select student whose last name end with n
+select * from students
+where last_name like '%n'
