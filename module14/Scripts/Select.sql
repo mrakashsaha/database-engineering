@@ -154,3 +154,11 @@ where email ilike 'A%'
 --select student whose last name end with n
 select * from students
 where last_name like '%n'
+
+--not operator
+select first_name, country from students
+where not country = 'India';
+
+select first_name, country, grade from students
+where not grade = 'A+';
+
