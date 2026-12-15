@@ -42,6 +42,6 @@ values
 (5, 5, '2023-06-09', 60, 79.99);
 
 --extra insertion
-nsert into enrollments (student_id, course_id, enrollment_date, progress_percentage, paid_amount)
+insert into enrollments (student_id, course_id, enrollment_date, progress_percentage, paid_amount)
 values
-(1, 1, '2026-05-01', 80, 49.99),
+(1, 1, '2026-05-01', 80, 49.99);

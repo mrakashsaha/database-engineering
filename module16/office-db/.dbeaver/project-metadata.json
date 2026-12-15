@@ -1,0 +1,1 @@
+{"resources":{"Scripts/select_operation.sql":{"default-projectId":"office_db","default-datasource":"postgres-jdbc-1a279197b09-811473ae633c4ab","default-catalog":"office","default-schema":"public"},"Scripts/table_creation.sql":{"default-projectId":"office_db","default-datasource":"postgres-jdbc-1a279197b09-811473ae633c4ab","default-catalog":"office","default-schema":"public"}}}
