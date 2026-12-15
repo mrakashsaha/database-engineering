@@ -74,7 +74,21 @@ right join courses on enrollments.course_id = courses.course_id;
 
 --
 --Display all students and all courses, even if there is no matching enrollment, using a FULL JOIN.
+
+select * from students s
+full join enrollments e on s.student_id = e.student_id
+full join courses c on c.course_id = e.enrollment_id;
+
 --
 --Show the number of enrollments per year based on enrollment_date.
+select count (*) as total_enrollment,  extract(year from enrollment_date) as enrollment_year
+from enrollments
+group by enrollment_year;
 --
 --Find the average progress percentage per course, ignoring NULL values.
+select e.course_id, c.course_title, avg(e.progress_percentage) from enrollments e 
+join courses c on e.course_id = c.course_id
+group by e.course_id, c.course_title;
+
+select * from enrollments;
+
