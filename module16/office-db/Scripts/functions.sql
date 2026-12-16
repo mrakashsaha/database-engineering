@@ -23,5 +23,4 @@ select delete_emp_id(24);
 
 select * from employees;
 
-
  
