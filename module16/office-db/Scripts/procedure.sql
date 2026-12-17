@@ -23,8 +23,8 @@ create procedure increase_low_salary (dept varchar(50))
 language plpgsql
 as
 $$
-declare
-avg_salary int;
+-- to declear a variable name
+declare avg_salary int;
 
 begin
  select avg(salary) into avg_salary from employees where department = dept;
